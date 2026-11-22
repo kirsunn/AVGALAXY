@@ -1,10 +1,11 @@
-# Architecture — ArchiMate & BPMN 2.0
+# Architecture — ArchiMate & BPMN
 
-Заготовки под нотации. Пока — markdown + mermaid (portable). Позже: экспорт в Archi / Camunda.
+Витрина. Полный канон — private **AVGALAXY-VIP** / `architecture/`.
 
 | Файл | Нотация | Статус |
-|---|---|---|
-| [archimate-context.md](archimate-context.md) | ArchiMate (контекст) | черновик v0 |
-| [bpmn-norm-check.md](bpmn-norm-check.md) | BPMN 2.0 | черновик v0 |
+|------|---------|--------|
+| [archimate-context.md](archimate-context.md) | ArchiMate context | v0.8 |
+| [bpmn-core-process.md](bpmn-core-process.md) | BPMN основной БП | v0.1 |
+| [bpmn-norm-check.md](bpmn-norm-check.md) | BPMN узкий check | stub |
 
-Связь с продуктом: `02-ARCHITECTURE.md`, `adr/`, пилот area-check-v0.
+Стек ~3 года и ADR — в VIP.

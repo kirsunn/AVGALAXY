@@ -4,8 +4,10 @@
 
 > Нормативная проверка BIM с явным следом: snapshot → criterion → finding → **human decision**.
 
-Техническая кухня (пилоты, schemas, сырьё BRAIM) — в **приватном** репозитории  
+Рабочий **репо** (пилоты, schemas, сырьё BRAIM, карточки **ALX-***) — в **приватном**  
 [`AVGALAXY-VIP`](https://github.com/kirsunn/AVGALAXY-VIP) (доступ по запросу).
+
+Линейка субпродуктов: **BUILD · BASE · CALC · HUB · CONN** (ядра — внутри каждого; см. ArchiMate / VIP `products/`).
 
 ## Для спонсора (1 строка)
 
@@ -15,10 +17,11 @@
 
 1. [strategy/ONE-PAGER.md](strategy/ONE-PAGER.md)  
 2. [strategy/GRANTS-ROADMAP.md](strategy/GRANTS-ROADMAP.md) — в т.ч. **90 дней**  
-3. [architecture/](architecture/) — ArchiMate + BPMN (шлюз HUMAN_DECISION)  
+3. [architecture/archimate-context.md](architecture/archimate-context.md) · [bpmn-core-process.md](architecture/bpmn-core-process.md)  
+
 4. [strategy/BOUNDARIES.md](strategy/BOUNDARIES.md) — что не делаем  
 5. [TASKS.md](TASKS.md) — очередь для ИИ-проверяющего  
-6. [TEAM-GLOSSARY.md](TEAM-GLOSSARY.md) — язык команды (канон, витрина, кухня…)  
+6. [TEAM-GLOSSARY.md](TEAM-GLOSSARY.md) — язык команды (канон, витрина, репо…)  
 
 ## Полки
 
