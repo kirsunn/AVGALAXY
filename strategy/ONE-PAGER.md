@@ -18,10 +18,10 @@
 ## Решение
 
 **AVGALAXY** (*AV*+*GALAXY* — вселенная **аватаров** зданий): модель → явный `geometry_basis` → sealed snapshot → criterion → finding → **human decision**.  
-Аватар = цифровая копия объекта; **ALX-*** — модули вокруг него: BUILD · BASE · CALC · HUB · CONN (+ TZ/VAR…).  
-`AV*` = техслой форматов, не имя продукта. Маппинг IFC/bSDD — кандидаты, не истины.
+Аватар = цифровая копия объекта; **ALX-*** — модули: **BUILD → BASE → CALC → HUB → BRIDGE** · требования **BASE · IDS · TZ**.  
+`AV*` = техслой форматов, не имя продукта. Вход: IFC4/openBIM · IFC5 не вход. Маппинг IFC/bSDD — кандидаты, не истины.
 
-Линейка и ArchiMate: [architecture/archimate-context.md](../architecture/archimate-context.md). Канон карточек — private **репо** VIP.
+Линейка и ArchiMate: [architecture/archimate-context.md](../architecture/archimate-context.md). Канон карточек и пилоты — private **VIP**.
 
 ## Измеримый outcome (цель пилота)
 
@@ -40,7 +40,7 @@
 
 ## Что уже доказано
 
-Детали в private [AVGALAXY-VIP](https://github.com/kirsunn/AVGALAXY-VIP) (по запросу): пилот СП-54 5.11.6, D01–D13, glossary mapping.
+Детали в private [AVGALAXY-VIP](https://github.com/kirsunn/AVGALAXY-VIP) (по запросу): ACC ИЖС (СП 55 высота/площади/этажность · Hu OK), D01–D13, glossary · NORM gate.
 
 ## Дальше
 
