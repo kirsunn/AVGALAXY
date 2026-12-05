@@ -38,10 +38,18 @@
 | Принимает решение по finding | Human decision maker (не ИИ) |
 | Готовит модель/пилот | BIM-специалист + private репо VIP |
 
-## Что уже доказано
+## Что уже доказано (VIP · 2026-12-05)
 
-Детали в private [AVGALAXY-VIP](https://github.com/kirsunn/AVGALAXY-VIP) (по запросу): ACC ИЖС (СП 55 высота/площади/этажность · Hu OK), D01–D13, glossary · NORM gate.
+В private [AVGALAXY-VIP](https://github.com/kirsunn/AVGALAXY-VIP):
+
+- ACC ИЖС **5 правил** Hu OK: СП 55 высота/площади/этажность · СП 42 разрыв 15 м · СП 4 пожар 6 м (срез)  
+- **CALC** высота: `CALCULATED` / `UNKNOWN` (нет входов ≠ фейк)  
+- Цепочка **BASE→CALC→IDS→human decision** на FLAT_JSON (Hu OK PASS+FAIL)  
+- След: quote + sha редакции · отчёт advisory ≠ госэкспертиза  
+
+Публично здесь — только витрина; байты норм и JSON пилотов не выкладываем.
 
 ## Дальше
 
-См. [GRANTS-ROADMAP.md](GRANTS-ROADMAP.md) · [BOUNDARIES.md](BOUNDARIES.md) · [architecture/](../architecture/).
+См. [GRANTS-ROADMAP.md](GRANTS-ROADMAP.md) · [BOUNDARIES.md](BOUNDARIES.md) · [architecture/](../architecture/) · VIP: Wave 4+ / calc-area / BASE-процессор.
+
